@@ -1,10 +1,3 @@
 ## Database Schema Design
 
-![db-schema]
-
-[db-schema]()
-
-## Users
-| column name | data type | details |
-|-------------|----------|----------|
-| id |  | details |
+[db-schema](https://github.com/ccnuxuji/airdnd/blob/main/images/airdnd_dbdiagram.png?raw=true)
